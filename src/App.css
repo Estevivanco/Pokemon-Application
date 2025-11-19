@@ -1,0 +1,89 @@
+.body-container {
+  display: flex;
+  flex: 1;
+  position: relative;
+  margin-bottom: 80px;
+}
+
+.color-box {
+  width: 100%;
+  height: 20px;
+  background-color: #00adb5;
+}
+
+.full-body-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100%;
+}
+
+@media (max-width: 1024px) {
+  .welcome-title {
+    font-size: 3rem;
+  }
+
+  .welcome-text {
+    font-size: 1.2rem;
+    max-width: 400px;
+  }
+
+  .start-img-container {
+    width: 180px;
+  }
+
+  .start-button {
+    font-size: 1.1rem;
+    padding: 0.9rem 2rem;
+  }
+
+  .running-pikachu {
+    width: 110px;
+    bottom: 70px;
+    right: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .full-body-container {
+    height: 100vh;
+  }
+  aside {
+    margin-top: 140px;
+  }
+
+  .body-container {
+    margin-bottom: 70px;
+    overflow-y: auto;
+  }
+
+  .landing-page {
+    padding: 1rem;
+    min-height: calc(100vh - 140px);
+  }
+
+  .welcome-title {
+    font-size: 2.2rem;
+  }
+
+  .welcome-text {
+    font-size: 1rem;
+    padding: 0 1rem;
+    max-width: 320px;
+  }
+
+  .start-img-container {
+    width: 140px;
+  }
+
+  .start-button {
+    font-size: 1rem;
+    padding: 0.8rem 1.8rem;
+  }
+
+  .running-pikachu {
+    bottom: 70px;
+    right: 15px;
+    width: 70px;
+  }
+}
